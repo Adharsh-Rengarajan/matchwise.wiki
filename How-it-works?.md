@@ -1,0 +1,2 @@
+<img width="1276" height="686" alt="image" src="https://github.com/user-attachments/assets/a5139224-dac3-4808-b7f0-cc1dfaaf8ad8" />
+Overview The How It Works Page outlines the operational flow of the MatchWise platform, demonstrating how the "Intelligent job matching" system functions for its two primary user bases: Job Seekers and Recruiters.
