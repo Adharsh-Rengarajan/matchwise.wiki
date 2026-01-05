@@ -1,1 +1,2 @@
 <img width="1280" height="653" alt="image" src="https://github.com/user-attachments/assets/e0bf07eb-4f73-4f55-ac48-bceece048a1d" />
+Overview The Features Page serves as the main informational section for the MatchWise application, designed to communicate the platform's value proposition to both job seekers and recruiters. It specifically addresses the pain points of traditional Applicant Tracking Systems (ATS).
