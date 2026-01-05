@@ -1,0 +1,4 @@
+
+<img width="1261" height="685" alt="image" src="https://github.com/user-attachments/assets/e5c81ccc-711a-4aa7-b1ce-05eca65e91a7" />
+
+The Job Details view provides a comprehensive operational snapshot for a specific role, centrally displaying core information such as the full job description, required technical skill tags, and custom screening questions regarding sponsorship. A dedicated sidebar tracks real-time hiring metrics like total applications and interview counts while offering quick access to essential metadata including the salary range and employment type. This interface allows recruiters to effectively manage their pipeline through direct action buttons that enable them to immediately view candidates or update the listing's hiring status from a single, organized screen.
